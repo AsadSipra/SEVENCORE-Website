@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
@@ -41,9 +41,7 @@ export default function Navbar() {
           onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
           className="flex items-center gap-2 text-xl font-bold text-white tracking-tight"
         >
-          <img src="/logo.png" alt="TechnersLab Logo" className="w-8 h-8 object-contain rounded-lg" />
-          <span>TechnersLab</span>
-          <span className="w-1.5 h-1.5 rounded-full bg-[#06B6D4] mb-3 ml-0.5" />
+          <img src="/new-logo.png" alt="TechnersLab Logo" className="h-30 w-auto object-contain" />
         </a>
 
         {/* Desktop Nav */}

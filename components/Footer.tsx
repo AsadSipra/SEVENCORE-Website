@@ -1,6 +1,6 @@
 "use client";
 
-import { Zap, GitBranch, Briefcase, MessageCircle, Mail, ArrowUpRight } from "lucide-react";
+import { GitBranch, Briefcase, MessageCircle, Mail, ArrowUpRight } from "lucide-react";
 
 const footerLinks = {
   Services: [
@@ -44,9 +44,7 @@ export default function Footer() {
           {/* Brand col */}
           <div className="lg:col-span-2 flex flex-col gap-5">
             <a href="#" className="flex items-center gap-2 text-xl font-bold text-white w-fit">
-              <img src="/logo.png" alt="TechnersLab Logo" className="w-8 h-8 object-contain rounded-lg" />
-              <span>TechnersLab</span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#06B6D4] mb-3 ml-0.5" />
+              <img src="/new-logo.png" alt="TechnersLab Logo" className="h-30 w-auto object-contain" />
             </a>
             <p className="text-[#94A3B8] text-sm leading-relaxed max-w-xs">
               We build software, train developers, and power businesses with AI.
@@ -125,7 +123,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-[#1E293B] py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-[#4B5563] text-xs">
-            © {new Date().getFullYear()} TechnersLab. All rights reserved.
+            © {new Date().getFullYear()} TechnerLab. All rights reserved.
           </p>
           <div className="flex gap-6">
             {["Privacy Policy", "Terms of Service"].map((item) => (
