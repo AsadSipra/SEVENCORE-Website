@@ -5,7 +5,6 @@
 @source "../app/**/*.{ts,tsx}";
 
 @layer base {
-
   *,
   *::before,
   *::after {
@@ -19,27 +18,51 @@
   }
 }
 
-@source "../components/**/*.{ts,tsx}";
-@source "../app/**/*.{ts,tsx}";
-
 @theme {
-  /* ── Colors ── */
-  --color-base: #0A0E1A;
-  --color-surface: #111827;
-  --color-surface-2: #1A2235;
-  --color-primary: #7C3AED;
-  --color-primary-light: #A855F7;
-  --color-highlight: #06B6D4;
-  --color-text-main: #F8FAFC;
-  --color-text-muted: #94A3B8;
-  --color-border: #1E293B;
+  /* ── Backgrounds ── */
+  --color-base:        #0A0E1A;
+  --color-surface:     #111827;
+  --color-surface-2:   #1A2235;
+  --color-surface-3:   #0D1117;
+
+  /* ── Borders ── */
+  --color-border:        #1E293B;
+  --color-border-strong: #2C3344;
+
+  /* ── Brand accent (violet — preserved) ── */
+  --color-primary:        #7C3AED;
+  --color-primary-hover:  #6D28D9;
+  --color-primary-light:  #A855F7;
+
+  /* ── Secondary accent (cyan — preserved) ── */
+  --color-highlight:       #06B6D4;
+  --color-highlight-light: #22D3EE;
+
+  /* ── Category accents ── */
+  --color-cat-a: #F59E0B;
+  --color-cat-b: #6366F1;
+  --color-cat-c: #10B981;
+
+  /* ── Track accents ── */
+  --color-track-fullstack: #6366F1;
+  --color-track-devops:    #06B6D4;
+
+  /* ── Text ── */
+  --color-text-main:      #F8FAFC;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted:     #94A3B8;
+  --color-text-faint:     #64748B;
+
+  /* ── Semantic ── */
+  --color-success: #10B981;
+  --color-error:   #F87171;
+  --color-warning: #F59E0B;
 
   /* ── Fonts ── */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
-/* ── Base overrides (on top of Tailwind v4 Preflight) ── */
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -55,9 +78,19 @@
     overflow-x: hidden;
   }
 
-  /* Restore pointer cursor on buttons */
   button:not(:disabled),
   [role="button"]:not(:disabled) {
     cursor: pointer;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
